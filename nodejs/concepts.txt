@@ -1,0 +1,4 @@
+Node.js is a javascript runtime environment that allows you to run javascript outside of 
+your webbrowser. 
+
+nvm -> node version manager.
